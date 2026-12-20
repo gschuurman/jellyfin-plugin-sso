@@ -1,7 +1,7 @@
 name: "SSO Authentication"
 guid: "505ce9d1-d916-42fa-86ca-673ef241d7df"
 imageUrl: "https://raw.githubusercontent.com/9p4/jellyfin-plugin-sso/main/img/logo.png"
-version: "5.0.0.0"
+version: "5.0.1.0"
 targetAbi: "12.0.0.0"
 framework: "net10.0"
 owner: "9p4"
@@ -15,6 +15,7 @@ artifacts:
   - "Duende.IdentityModel.OidcClient.dll"
   - "Duende.IdentityModel.dll"
 changelog: |
+  5.0.1.0: Send the standard Authorization header instead of X-Emby-Authorization, which Jellyfin 12 ignores (EnableLegacyAuthorization is off); fixes account linking
   5.0.0.0: Jellyfin 12 (net10.0); drop the vulnerable System.Security.Cryptography.Xml 6.0.1 package (the framework copy is used)
   4.0.0.4: Fix security issue in SAML
   4.0.0.0: Jellyfin 10.11
