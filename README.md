@@ -1,3 +1,6 @@
+> **Fork for Jellyfin 12.** Upstream (9p4/jellyfin-plugin-sso) is archived and targets Jellyfin 10.11.
+> This fork's `jellyfin-12` branch builds the same plugin against Jellyfin 12.x (net10.0), released as 5.x.
+
 <h1 align="center">Jellyfin SSO Plugin</h1>
 
 <p align="center">
